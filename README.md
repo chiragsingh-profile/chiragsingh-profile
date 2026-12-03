@@ -3,7 +3,12 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
+A Cybersecurity enthusiast passionate about protecting digital environments and exploring emerging security threats.
+                My primary interests include SOC, ISO 27001, Malware Analysis and Cloud Security.
+                     I enjoy working on hands-on labs, analyzing sec logs, investigating suspicious activities and understanding how organizations identify and manage sec risks.
+                     My Goal: To grow as a cybersecurity proffessional and contribute to building a safer digital environment.
+                     
+                    
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
