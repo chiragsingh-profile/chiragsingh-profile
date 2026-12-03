@@ -35,7 +35,8 @@ Loading...
       <br/><br/>
       <!-- Featured Quick Repo Links -->
     
-    </td>
+    <cd repository>
+    
   </td>
 </table>
 <!-- <p align="center">
