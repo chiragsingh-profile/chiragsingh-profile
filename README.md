@@ -29,7 +29,17 @@ A Cybersecurity enthusiast passionate about protecting digital environments and 
 ## Cybersecurity Tools-
 
 > ## SOC Analyst
-<p align="center"><img src="https://cdn.simpleicons.org/splunk/E20082" alt="Splunk" width="48" height="48" style="margin: 4px;" /><img src="https://img.shields.io/badge/Suricata-F37021?style=for-the-badge&logo=shield&logoColor=white" alt="Suricata" height="32" style="margin: 4px;" /><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
+## SOC Analyst
+<p align="center">
+  <img src="https://cdn.simpleicons.org/splunk/E20082" alt="Splunk" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/chiragsingh-profile/chiragsingh-profile/main/suricata.png" alt="Suricata" width="48" height="48" />
+  <img src="https://cdn.simpleicons.org/wireshark/1679A7" alt="Wireshark" width="48" height="48" />
+  <img src="https://cdn.simpleicons.org/elastic/005571" alt="Elastic SIEM" width="48" height="48" />
+  <img src="https://cdn.simpleicons.org/kalilinux/557C94" alt="Kali Linux" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" />
+</p>
 
 > ## Malware Analysis
 <p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
