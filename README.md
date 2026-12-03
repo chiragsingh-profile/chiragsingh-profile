@@ -10,12 +10,44 @@ A Cybersecurity enthusiast passionate about protecting digital environments and 
                      
                     
 
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <!-- <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=chiragsingh-profile"><img src="https://www.gitskins.com/api/section/stats?username=chiragsingh-profile&theme=github-dark&mode=dark" alt="chiragsingh-profile's GitHub Stats" width="49%" /></a> -->
-  <img src="https://streak-stats.demolab.com/?user=chiragsingh-profile&theme=nightowl&hide_border=true&cache_seconds=86400" alt="chiragsingh-profile's GitHub Streak"  />
-</p>
-
+<table width="100%">
+  <tr>
+    <!-- LEFT SIDE: CERTIFICATIONS LIST -->
+    <td width="55%" valign="top">
+      <h3 align="center">📜 Certifications & Credentials</h3>
+      <ul>
+        <li>✅ <b>ISO/IEC 27001 Information Security</b> — Lead Auditor / ISMS Fundamentals</li>
+        <li>✅ <b>Google Cloud Security Operations</b> — SIEM & SOAR Operations</li>
+        <li>✅ <b>Splunk Enterprise Security</b> — Threat Intel & Asset Management</li>
+        <li>✅ <b>SOC Analyst Level 1</b> — Log Analysis, Incident Triage & Phishing</li>
+        <li>✅ <b>Network Security & Firewalls</b> — TCP/IP, VPN, IPsec & IDS/IPS</li>
+        <li>🔄 <b>Malware Analysis & Threat Hunting</b> — Ongoing Practical Labs</li>
+      </ul>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Status-Active_SOC_Learner-00E5FF?style=for-the-badge&logo=shield&logoColor=black" alt="SOC Status" />
+      </p>
+    </td>
+    <!-- RIGHT SIDE: CLICKABLE REPOSITORIES CARD -->
+    <td width="45%" valign="top" align="center">
+      <h3>📂 Explore My Repositories</h3>
+      <a href="https://github.com/chiragsingh-profile?tab=repositories" target="_blank">
+        <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2500&pause=800&color=00FF9D&background=0D1117&center=true&vCenter=true&width=340&height=70&lines=%5B+%E2%9A%A1+CLICK+TO+VIEW+ALL+REPOS+%5D;%3E+SOC_Labs+%26+Detection_Rules;%3E+Splunk+%7C+Suricata+%7C+Python" alt="Click to View All Repositories" />
+      </a>
+      <br/><br/>
+      <a href="https://github.com/chiragsingh-profile?tab=repositories" target="_blank">
+        <img src="https://img.shields.io/badge/🚀_Open_All_GitHub_Repos-1F6FEB?style=for-the-badge&logo=github&logoColor=white" alt="All Repositories" />
+      </a>
+      <br/><br/>
+      <!-- Featured Quick Repo Links -->
+      <a href="https://github.com/chiragsingh-profile?tab=repositories&q=soc" target="_blank">
+        <img src="https://img.shields.io/badge/🛡️_SOC_Detection_Labs-0D1117?style=flat-square&logo=splunk&logoColor=E20082" alt="SOC Labs" />
+      </a>
+      <a href="https://github.com/chiragsingh-profile?tab=repositories&q=security" target="_blank">
+        <img src="https://img.shields.io/badge/🔍_Malware_%26_Phishing-0D1117?style=flat-square&logo=virustotal&logoColor=394EFF" alt="Malware Analysis" />
+      </a>
+    </td>
+  </tr>
+</table>
 <!-- <p align="center">
   <img src="https://www.gitskins.com/api/section/stack?username=chiragsingh-profile&theme=github-dark&mode=dark" alt="Top Languages" />
 </p> -->
