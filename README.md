@@ -29,7 +29,6 @@ A Cybersecurity enthusiast passionate about protecting digital environments and 
 ## Cybersecurity Tools-
 
 > ## SOC Analyst
-## SOC Analyst
 <p align="center">
   <img src="https://cdn.simpleicons.org/splunk/E20082" alt="Splunk" width="48" height="48" />
   <img src="https://cdn.simpleicons.org/snort/E51F24" alt="IDS/IPS (Snort)" width="48" height="48" />
@@ -39,6 +38,9 @@ A Cybersecurity enthusiast passionate about protecting digital environments and 
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/windows8/windows8-original.svg" alt="Microsoft Defender" width="48" height="48" />
   <img src="https://cdn.simpleicons.org/virustotal/394EFF" alt="VirusTotal" width="48" height="48" />
   <img src="https://cdn.simpleicons.org/pfsense/212121" alt="pfSense Firewall" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/windows8/windows8-original.svg" alt="Microsoft Defender" width="48" height="48" />
+  <img src="https://cdn.simpleicons.org/mxtoolbox/F37021" alt="MXToolbox" width="48" height="48" />
+  <img src="https://cdn.simpleicons.org/abuseipdb/FF4500" alt="AbuseIPDB" width="48" height="48" />
 </p>
 
 > ## Malware Analysis
