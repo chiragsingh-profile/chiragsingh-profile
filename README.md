@@ -32,7 +32,7 @@ A Cybersecurity enthusiast passionate about protecting digital environments and 
 ## SOC Analyst
 <p align="center">
   <img src="https://cdn.simpleicons.org/splunk/E20082" alt="Splunk" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/chiragsingh-profile/chiragsingh-profile/main/suricata.png" alt="Suricata" width="48" height="48" />
+  <img src="https://cdn.simpleicons.org/snort/E51F24" alt="IDS/IPS (Snort)" width="48" height="48" />
   <img src="https://cdn.simpleicons.org/wireshark/1679A7" alt="Wireshark" width="48" height="48" />
   <img src="https://cdn.simpleicons.org/elastic/005571" alt="Elastic SIEM" width="48" height="48" />
   <img src="https://cdn.simpleicons.org/kalilinux/557C94" alt="Kali Linux" width="48" height="48" />
