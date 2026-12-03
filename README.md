@@ -50,4 +50,4 @@ A Cybersecurity enthusiast passionate about protecting digital environments and 
 
 
 
-<p align="center"><sub>CH1R4G · 
+<p align="center"><sub>CH1R4G ~
