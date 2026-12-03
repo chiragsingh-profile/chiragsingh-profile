@@ -18,8 +18,8 @@ A Cybersecurity enthusiast passionate about protecting digital environments and 
       <ul>
 Loading...
       </ul>
-     <p align="center">
-        < />
+    <p align="center">
+        <img src="https://img.shields.io/badge/Status-Active_SOC_Learner-00E5FF?style=for-the-badge&logo=shield&logoColor=black" alt=" Status" />
       </p>
     </td>
     <!-- RIGHT SIDE: CLICKABLE REPOSITORIES CARD -->
