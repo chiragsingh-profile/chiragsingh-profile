@@ -48,6 +48,6 @@ A Cybersecurity enthusiast passionate about protecting digital environments and 
   <!---->
 </div>
 
-<p align="center"><sub>CH1R4G</sub></p>
+
 
 <p align="center"><sub>CH1R4G · 
