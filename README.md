@@ -36,9 +36,7 @@ A Cybersecurity enthusiast passionate about protecting digital environments and 
   <img src="https://cdn.simpleicons.org/wireshark/1679A7" alt="Wireshark" width="48" height="48" />
   <img src="https://cdn.simpleicons.org/elastic/005571" alt="Elastic SIEM" width="48" height="48" />
   <img src="https://cdn.simpleicons.org/kalilinux/557C94" alt="Kali Linux" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg" alt="Microsoft Defender" width="48" height="48" />
 </p>
 
 > ## Malware Analysis
