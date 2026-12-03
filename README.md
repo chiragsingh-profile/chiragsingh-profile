@@ -14,14 +14,9 @@ A Cybersecurity enthusiast passionate about protecting digital environments and 
   <tr>
     <!-- LEFT SIDE: CERTIFICATIONS LIST -->
     <td width="55%" valign="top">
-      <h3 align="center">📜 Certifications & Credentials</h3>
+      <h3 align="center">📜 Certifications</h3>
       <ul>
-        <li>✅ <b>ISO/IEC 27001 Information Security</b> — Lead Auditor / ISMS Fundamentals</li>
-        <li>✅ <b>Google Cloud Security Operations</b> — SIEM & SOAR Operations</li>
-        <li>✅ <b>Splunk Enterprise Security</b> — Threat Intel & Asset Management</li>
-        <li>✅ <b>SOC Analyst Level 1</b> — Log Analysis, Incident Triage & Phishing</li>
-        <li>✅ <b>Network Security & Firewalls</b> — TCP/IP, VPN, IPsec & IDS/IPS</li>
-        <li>🔄 <b>Malware Analysis & Threat Hunting</b> — Ongoing Practical Labs</li>
+Loading...
       </ul>
       <p align="center">
         <img src="https://img.shields.io/badge/Status-Active_SOC_Learner-00E5FF?style=for-the-badge&logo=shield&logoColor=black" alt="SOC Status" />
@@ -39,12 +34,7 @@ A Cybersecurity enthusiast passionate about protecting digital environments and 
       </a>
       <br/><br/>
       <!-- Featured Quick Repo Links -->
-      <a href="https://github.com/chiragsingh-profile?tab=repositories&q=soc" target="_blank">
-        <img src="https://img.shields.io/badge/🛡️_SOC_Detection_Labs-0D1117?style=flat-square&logo=splunk&logoColor=E20082" alt="SOC Labs" />
-      </a>
-      <a href="https://github.com/chiragsingh-profile?tab=repositories&q=security" target="_blank">
-        <img src="https://img.shields.io/badge/🔍_Malware_%26_Phishing-0D1117?style=flat-square&logo=virustotal&logoColor=394EFF" alt="Malware Analysis" />
-      </a>
+    
     </td>
   </tr>
 </table>
