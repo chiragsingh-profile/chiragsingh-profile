@@ -37,8 +37,7 @@ A Cybersecurity enthusiast passionate about protecting digital environments and 
   <img src="https://cdn.simpleicons.org/elastic/005571" alt="Elastic SIEM" width="48" height="48" />
   <img src="https://cdn.simpleicons.org/kalilinux/557C94" alt="Kali Linux" width="48" height="48" />
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/windows8/windows8-original.svg" alt="Microsoft Defender" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg" alt="Microsoft Defender" width="48" height="48" />
-  <img src="https://skillicons.dev/icons?i=windows" alt="Microsoft Defender" width="48" height="48" />
+  <img src="https://cdn.simpleicons.org/virustotal/394EFF" alt="VirusTotal" width="48" height="48" />
   <img src="https://cdn.simpleicons.org/pfsense/212121" alt="pfSense Firewall" width="48" height="48" />
 </p>
 
