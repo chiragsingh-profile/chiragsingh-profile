@@ -18,7 +18,9 @@ A Cybersecurity enthusiast passionate about protecting digital environments and 
       <ul>
 Loading...
       </ul>
-     
+     <p align="center">
+        < />
+      </p>
     </td>
     <!-- RIGHT SIDE: CLICKABLE REPOSITORIES CARD -->
     <td width="45%" valign="top" align="center">
