@@ -38,11 +38,7 @@ A Cybersecurity enthusiast passionate about protecting digital environments and 
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/windows8/windows8-original.svg" alt="Microsoft Defender" width="48" height="48" />
   <img src="https://cdn.simpleicons.org/virustotal/394EFF" alt="VirusTotal" width="48" height="48" />
   <img src="https://cdn.simpleicons.org/pfsense/212121" alt="pfSense Firewall" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/windows8/windows8-original.svg" alt="Microsoft Defender" width="48" height="48" />
-  <img src="https://cdn.simpleicons.org/mxtoolbox/F37021" alt="MXToolbox" width="48" height="48" />
-  <img src="https://cdn.simpleicons.org/abuseipdb/FF4500" alt="AbuseIPDB" width="48" height="48" />
-</p>
-
+  
 > ## Malware Analysis
 <p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
 
