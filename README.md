@@ -19,14 +19,14 @@ A Cybersecurity enthusiast passionate about protecting digital environments and 
 Loading...
       </ul>
       <p align="center">
-        <img src="https://img.shields.io/badge/Status-Active_SOC_Learner-00E5FF?style=for-the-badge&logo=shield&logoColor=black" alt="SOC Status" />
+        <img src="https://img.shields.io/badge/Status-Active_SOC_Learner-00E5FF?style=for-the-badge&logo=shield&logoColor=black" alt="Status" />
       </p>
     </td>
     <!-- RIGHT SIDE: CLICKABLE REPOSITORIES CARD -->
     <td width="45%" valign="top" align="center">
       <h3>📂 Explore My Repositories</h3>
       <a href="https://github.com/chiragsingh-profile?tab=repositories" target="_blank">
-        <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2500&pause=800&color=00FF9D&background=0D1117&center=true&vCenter=true&width=340&height=70&lines=%5B+%E2%9A%A1+CLICK+TO+VIEW+ALL+REPOS+%5D;%3E+SOC_Labs+%26+Detection_Rules;%3E+Splunk+%7C+Suricata+%7C+Python" alt="Click to View All Repositories" />
+        <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2500&pause=800&color=00FF9D&background=0D1117&center=true&vCenter=true&width=340&height=70&lines=%5B+%E2%9A%A1+CLICK+TO+VIEW+ALL+REPOS+%5D;%3E+SOC_Labs+%26+Malware_Analysis_lab;%3E+Cloud_Security_lab+%7C+ISO27001_lab+%7C+" alt="Click to View All Repositories" />
       </a>
       <br/><br/>
       <a href="https://github.com/chiragsingh-profile?tab=repositories" target="_blank">
