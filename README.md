@@ -11,7 +11,7 @@
 </picture>
 
 <p align="center">
-  <strong>SOC Analyst|Malware Analysis|Cloud Security|Iso 27001</strong> &nbsp;·&nbsp; Surat, India<br>
+  <strong>SOC Analyst | Malware Analysis | Cloud Security | ISO 27001</strong> &nbsp;·&nbsp; Surat, India<br>
   SOC Analyst focused on detection, threat hunting and incident response.<br>
   <img alt="Open to SOC &amp; blue-team roles" height="20" src="https://img.shields.io/badge/Open%20to-SOC%20%26%20Blue%20Team%20Roles-22d3ee?style=flat-square"><br>
   <a href="mailto:chiragsingh1809@gmail.com">Email</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/chiragsingh-profile/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://github.com/chiragsingh-profile">GitHub</a>
@@ -63,10 +63,10 @@ I&#x27;m a SOC analyst focused on security operations. I like turning noisy tele
   <img src="assets/projects-dark.svg" width="100%" alt="Top repositories">
 </picture>
 
-- [**Splunk-labs**](https://github.com/chiragsingh-profile/Splunk-labs) — No description yet. · ★ 0
-- [**Email-Phishing-Investigation**](https://github.com/chiragsingh-profile/Email-Phishing-Investigation) — Practical email security investigation covering email headers, SPF, DKIM, DMARC, IP and domain reputation analytics, IOC enrichment and SOC L1 incident response workflows. · ★ 0
-- [**n8n_projects**](https://github.com/chiragsingh-profile/n8n_projects) — here i make some projects using of n8n... · ★ 0
-- [**bin-scanner-test**](https://github.com/chiragsingh-profile/bin-scanner-test) — No description yet. · ★ 0
+- [**Splunk-labs**](https://github.com/chiragsingh-profile/Splunk-labs) — No description yet.
+- [**Email-Phishing-Investigation**](https://github.com/chiragsingh-profile/Email-Phishing-Investigation) — Practical email security investigation covering email headers, SPF, DKIM, DMARC, IP and domain reputation analytics, IOC enrichment and SOC L1 incident response workflows.
+- [**n8n_projects**](https://github.com/chiragsingh-profile/n8n_projects) — here i make some projects using of n8n...
+- [**bin-scanner-test**](https://github.com/chiragsingh-profile/bin-scanner-test) — No description yet.
 
 ### Education
 
@@ -91,7 +91,7 @@ Coursework: Network Security · Operating Systems · Cryptography · Cloud Compu
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg">
-  <img src="assets/stats-dark.svg" width="100%" alt="GitHub signal: repositories, stars, contributions and followers">
+  <img src="assets/stats-dark.svg" width="100%" alt="GitHub signal: repositories, contributions and core domains">
 </picture>
 
 <picture>
