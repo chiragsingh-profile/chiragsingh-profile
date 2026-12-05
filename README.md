@@ -1,85 +1,107 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Chirag Singh</h1>
+<!-- SOC analyst portfolio · personalize: python3 generate.py <your-username> -->
 
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+  <img src="assets/hero-dark.svg" width="100%" alt="SOC analyst hero: threat radar and live stats">
+</picture>
 
-## 📌 About Me
-A Cybersecurity enthusiast passionate about protecting digital environments and exploring emerging security threats.
-                My primary interests include SOC Analyst, ISO 27001, Malware Analysis and Cloud Security.
-                     I enjoy working on hands-on labs, analyzing sec logs, investigating suspicious activities and understanding how organizations identify and manage sec risks.
-                     My Goal: To grow as a cybersecurity proffessional and contribute to building a safer digital environment.
-                     
-                    
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/console-light.svg">
+  <img src="assets/console-dark.svg" width="100%" alt="SOC terminal: whoami, focus and availability">
+</picture>
 
-<table width="100%">
-  <tr>
-    <!-- LEFT SIDE: CERTIFICATIONS LIST -->
-    <td width="55%" valign="top">
-      <h3 align="center">📜 Certifications</h3>
-      <ul>
-Loading...
-      </ul>
-    <p align="center">
-        <img src="https://img.shields.io/badge/Status-Active_SOC_Learner-00E5FF?style=for-the-badge&logo=shield&logoColor=black" alt=" Status" />
-      </p>
-    </td>
-    <!-- RIGHT SIDE: CLICKABLE REPOSITORIES CARD -->
-    <td width="45%" valign="top" align="center">
-      <h3>📂 Explore My Repositories</h3>
-      <a href="https://github.com/chiragsingh-profile?tab=repositories" target="_blank">
-        <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2500&pause=800&color=00FF9D&background=0D1117&center=true&vCenter=true&width=340&height=70&lines=%5B+%E2%9A%A1+CLICK+TO+VIEW+ALL+REPOS+%5D;SOC_Lab;Malware_Analysis_lab;Cloud_Security_lab;ISO27001_lab" alt="Click to View All Repositories" />
-      </a>
-      <br/><br/>
-      <a href="https://github.com/chiragsingh-profile?tab=repositories" target="_blank">
-        <img src="https://img.shields.io/badge/🚀_Open_All_GitHub_Repos-1F6FEB?style=for-the-badge&logo=github&logoColor=white" alt="All Repositories" />
-      </a>
-      <br/><br/>
-      <!-- Featured Quick Repo Links -->
-    
-    <cd repository>
-    
-  </td>
-</table>
-<!-- <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=chiragsingh-profile&theme=github-dark&mode=dark" alt="Top Languages" />
-</p> -->
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=chiragsingh-profile&theme=github-dark&mode=dark" alt="CH1R4G's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=chiragsingh-profile&theme=github-dark&mode=dark" alt="chiragsingh-profile's Activity Graph" />
+  <strong>SOC Analyst</strong> &nbsp;·&nbsp; Vadodara, India<br>
+  SOC Analyst focused on detection, threat hunting and incident response.<br>
+  <img alt="Open to SOC &amp; blue-team roles" height="20" src="https://img.shields.io/badge/Open%20to-SOC%20%26%20Blue%20Team%20Roles-22d3ee?style=flat-square"><br>
+  <a href="mailto:chiragsingh1809@gmail.com">Email</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/chiragsingh-profile/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://github.com/chiragsingh-profile">GitHub</a>
 </p>
 
-## Cybersecurity Tools-
+### About me
 
- ## SOC Analyst
+I&#x27;m a SOC analyst focused on security operations. I like turning noisy telemetry into clear signal — triaging alerts, investigating suspicious activity, and documenting what actually happened. My hands-on toolkit includes Splunk, Elastic, Suricata and Microsoft Defender, plus threat-intel and firewall tooling. My focus areas are ISO/IEC 27001, malware analysis, and cloud security, and I&#x27;m open to SOC / blue-team opportunities.
+
+**Target roles** — SOC Analyst · Security Analyst · Blue Team  
+**Focus** — Detection · Threat hunting · Incident response  
+**Education** — B.Tech in Computer Science &amp; Engineering · Parul University  
+**Availability** — Open to SOC &amp; blue-team roles
+
+### Focus areas
+
+| 01 | 02 | 03 |
+|:--:|:--:|:--:|
+| **Detection**<br><sub>Signals, rules &amp; tuning</sub> | **Threat hunting**<br><sub>Hypothesis-driven investigation</sub> | **Incident response**<br><sub>Contain, eradicate, recover</sub> |
+
+### Core domains
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/domains-light.svg">
+  <img src="assets/domains-dark.svg" width="100%" alt="Core domains: ISO 27001, malware analysis and cloud security">
+</picture>
+
+### Skills & toolchain
+
+- **SIEM &amp; monitoring** &nbsp; `Splunk` &nbsp; `Elastic`
+- **Threat intel &amp; recon** &nbsp; `VirusTotal` &nbsp; `AbuseIPDB` &nbsp; `MXToolbox`
+- **Network detection** &nbsp; `Suricata`
+- **Host firewall** &nbsp; `UFW` &nbsp; `iptables` &nbsp; `nftables`
+- **Endpoint** &nbsp; `Microsoft Defender`
+- **Malware analysis** &nbsp; `Ghidra` &nbsp; `x64dbg` &nbsp; `Any.Run` &nbsp; `REMnux`
+- **Cloud security** &nbsp; `AWS` &nbsp; `Azure` &nbsp; `Prowler`
+- **ISO/IEC 27001** &nbsp; `ISMS` &nbsp; `Risk register` &nbsp; `Annex A controls`
+- **Scripting** &nbsp; `Python` &nbsp; `Bash`
+
+
+### Certifications
+
+> Certifications will be listed here as they are completed.
+
+### Projects
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/projects-light.svg">
+  <img src="assets/projects-dark.svg" width="100%" alt="Top repositories">
+</picture>
+
+- [**Splunk-labs**](https://github.com/chiragsingh-profile/Splunk-labs) — No description yet. · ★ 0
+- [**Email-Phishing-Investigation**](https://github.com/chiragsingh-profile/Email-Phishing-Investigation) — Practical email security investigation covering email headers, SPF, DKIM, DMARC, IP and domain reputation analytics, IOC enrichment and SOC L1 incident response workflows. · ★ 0
+- [**n8n_projects**](https://github.com/chiragsingh-profile/n8n_projects) — here i make some projects using of n8n... · ★ 0
+- [**bin-scanner-test**](https://github.com/chiragsingh-profile/bin-scanner-test) — No description yet. · ★ 0
+
+### Education
+
+**B.Tech in Computer Science &amp; Engineering** — Parul University
+
+Graduating 2028
+
+Coursework: Network Security · Operating Systems · Cryptography · Cloud Computing
+
+### Experience
+
+> Open to SOC / blue-team opportunities — ready to contribute from day one.
+
+### Labs & hands-on
+
+- Hands-on with Splunk, Elastic, Suricata and Microsoft Defender
+- Threat-intel workflows with VirusTotal, AbuseIPDB and MXToolbox
+- Hardening Linux hosts with UFW, iptables and nftables
+- Applying ISO/IEC 27001, malware analysis and cloud security in hands-on labs
+
+### GitHub activity
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg">
+  <img src="assets/stats-dark.svg" width="100%" alt="GitHub signal: repositories, stars, contributions and followers">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/heatmap-light.svg">
+  <img src="assets/heatmap-dark.svg" width="100%" alt="Contribution heatmap for the last 26 weeks">
+</picture>
+
+---
+
 <p align="center">
-  <img src="https://cdn.simpleicons.org/splunk/E20082" alt="Splunk" width="48" height="48" />
-  <img src="https://cdn.simpleicons.org/snort/E51F24" alt="IDS/IPS (Snort)" width="48" height="48" />
-  <img src="https://cdn.simpleicons.org/wireshark/1679A7" alt="Wireshark" width="48" height="48" />
-  <img src="https://cdn.simpleicons.org/elastic/005571" alt="Elastic SIEM" width="48" height="48" />
-  <img src="https://cdn.simpleicons.org/kalilinux/557C94" alt="Kali Linux" width="48" height="48" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/windows8/windows8-original.svg" alt="Microsoft Defender" width="48" height="48" />
-  <img src="https://cdn.simpleicons.org/virustotal/394EFF" alt="VirusTotal" width="48" height="48" />
-  <img src="https://cdn.simpleicons.org/pfsense/212121" alt="pfSense Firewall" width="48" height="48" />
+  <a href="mailto:chiragsingh1809@gmail.com">Email</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/chiragsingh-profile/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://github.com/chiragsingh-profile">GitHub</a><br>
+  <sub>chiragsingh-profile · detection &amp; response</sub>
 </p>
-  
- ## Malware Analysis
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
-
- ## Cloud Security
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
-
- ## ISO 27001
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
-
-
-## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/chiragsingh-profile" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://mail.google.com/mail/?view=cm&fs=1&to=chiragsingh1809@gmail.com;su=Connecting%20with%20CH1R4G" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
-
-<div align="center">
-  <!---->
-</div>
-
-
-
-<p align="center"><sub>CH1R4G ~
