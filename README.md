@@ -26,11 +26,6 @@ I&#x27;m a SOC analyst focused on security operations. I like turning noisy tele
 **Education** — B.Tech in Computer Science &amp; Engineering · Parul University  
 **Availability** — Open to SOC &amp; blue-team roles
 
-### Focus areas
-
-| 01 | 02 | 03 |
-|:--:|:--:|:--:|
-| **Detection**<br><sub>Signals, rules &amp; tuning</sub> | **Threat hunting**<br><sub>Hypothesis-driven investigation</sub> | **Incident response**<br><sub>Contain, eradicate, recover</sub> |
 
 ### Core domains
 
