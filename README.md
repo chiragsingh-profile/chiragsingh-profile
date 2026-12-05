@@ -44,7 +44,6 @@ I&#x27;m a SOC analyst focused on security operations. I like turning noisy tele
 - **Malware analysis** &nbsp; `Ghidra` &nbsp; `x64dbg` &nbsp; `Any.Run` &nbsp; `REMnux`
 - **Cloud security** &nbsp; `AWS` &nbsp; `Azure` &nbsp; `Prowler`
 - **ISO/IEC 27001** &nbsp; `ISMS` &nbsp; `Risk Management` &nbsp; `Annex A controls`
-- **Scripting** &nbsp; `Python` &nbsp; `Bash`
 
 
 ### Certifications
