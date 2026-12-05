@@ -11,7 +11,7 @@
 </picture>
 
 <p align="center">
-  <strong>SOC Analyst | Malware Analysis | Cloud Security | Iso 27001</strong> &nbsp;·&nbsp; Vadodara, India<br>
+  <strong>SOC Analyst|Malware Analysis|Cloud Security|Iso 27001</strong> &nbsp;·&nbsp; Vadodara, India<br>
   SOC Analyst focused on detection, threat hunting and incident response.<br>
   <img alt="Open to SOC &amp; blue-team roles" height="20" src="https://img.shields.io/badge/Open%20to-SOC%20%26%20Blue%20Team%20Roles-22d3ee?style=flat-square"><br>
   <a href="mailto:chiragsingh1809@gmail.com">Email</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/chiragsingh-profile/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://github.com/chiragsingh-profile">GitHub</a>
