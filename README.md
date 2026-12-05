@@ -41,14 +41,14 @@ I&#x27;m a SOC analyst focused on security operations. I like turning noisy tele
 
 ### Skills & toolchain
 
-- **SIEM &amp; monitoring** &nbsp; `Splunk` &nbsp; `Elastic`
+- **SIEM &amp; monitoring** &nbsp; `Splunk` &nbsp; `Wazuh`
 - **Threat intel &amp; recon** &nbsp; `VirusTotal` &nbsp; `AbuseIPDB` &nbsp; `MXToolbox`
 - **Network detection** &nbsp; `Suricata`
 - **Host firewall** &nbsp; `UFW` &nbsp; `iptables` &nbsp; `nftables`
-- **Endpoint** &nbsp; `Microsoft Defender`
+- **Endpoint** &nbsp; `Wazuh`
 - **Malware analysis** &nbsp; `Ghidra` &nbsp; `x64dbg` &nbsp; `Any.Run` &nbsp; `REMnux`
 - **Cloud security** &nbsp; `AWS` &nbsp; `Azure` &nbsp; `Prowler`
-- **ISO/IEC 27001** &nbsp; `ISMS` &nbsp; `Risk register` &nbsp; `Annex A controls`
+- **ISO/IEC 27001** &nbsp; `ISMS` &nbsp; `Risk Management` &nbsp; `Annex A controls`
 - **Scripting** &nbsp; `Python` &nbsp; `Bash`
 
 
